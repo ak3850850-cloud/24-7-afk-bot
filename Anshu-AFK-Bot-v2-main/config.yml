@@ -13,8 +13,8 @@ accounts:
     type: offline     # offline for cracked servers, microsoft for premium
 
 # Minecraft server to join
-serverHost: example.com            # Server address (the SERVER_HOST environment variable overrides it)
-serverPort: 25565                  # Server port (the SERVER_PORT environment variable overrides it)
+serverHost: CocoVile.aternos.me            # Server address (the SERVER_HOST environment variable overrides it)
+serverPort: 25170                  # Server port (the SERVER_PORT environment variable overrides it)
 serverVersion: "1.21.1"            # Minecraft version the bot connects with
 serverViewDistance: short          # Chunks kept in memory: tiny (2), short (4), normal (8), far (12) or a number. Lower uses less RAM
 serverConnectTimeout: 60000        # ms to wait for the bot to spawn before retrying
