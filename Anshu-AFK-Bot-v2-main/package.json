@@ -1,18 +1,21 @@
 {
-  "name": "minecraft-afk-bot",
-  "version": "2.2",
-  "description": "Robust AFK bot for Minecraft servers with infinite uptime.",
-  "main": "index.js",
+  "name": "OfflineServer",
+  "version": "1.0.2",
+  "description": "AFK bot that keeps a Minecraft server online.",
+  "main": "src/index.js",
   "scripts": {
-    "start": "node index.js",
-    "test": "node --check index.js"
+    "start": "node src/index.js",
+    "test": "node --check src/index.js && node --check src/rejoin.js"
   },
-  "author": "Lamgerr",
   "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
-    "express": "^4.18.1",
+    "js-yaml": "^4.1.0",
     "minecraft-data": "^3.103.0",
+    "minecraft-protocol": "^1.67.0",
     "mineflayer": "^4.34.0",
-    "mineflayer-pathfinder": "^2.1.1"
+    "mineflayer-pathfinder": "^2.4.5"
   }
 }
